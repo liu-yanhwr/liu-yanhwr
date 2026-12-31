@@ -15,8 +15,11 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [study8677/PDFSpilit #16](https://github.com/study8677/PDFSpilit/pull/16) | Preview output PDF count and final-page count for interval splits | Open |
 | [auditscan-sh/mcpproof #19](https://github.com/auditscan-sh/mcpproof/pull/19) | Give fixture tests a 60s timeout instead of the 15s product default | Open |
 | [jordanrburger/session-bridge #94](https://github.com/jordanrburger/session-bridge/pull/94) | Reject non-positive `--limit` values in `list_antigravity_sessions` | Open |
-| [stackshy/cloudemu #2375](https://github.com/stackshy/cloudemu/pull/2375) | Allow `+` and `@` in OCI user names, matching real OCI rules | Open |
+| [stackshy/cloudemu #2375](https://github.com/stackshy/cloudemu/pull/2375) | Allow `+` and `@` in OCI user names, matching real OCI rules | Merged |
 | [jahnavi-s-it/Museum-of-Dead-Tech #6](https://github.com/jahnavi-s-it/Museum-of-Dead-Tech/pull/6) | Add ArrowLeft/ArrowRight keyboard navigation to the exhibit modal | Open |
+| [esploro-group/carveout #137](https://github.com/esploro-group/carveout/pull/137) | Validate `--sign-out` against `--sign` and refuse overwriting inputs | Merged |
+| [aryankahar31/runx #109](https://github.com/aryankahar31/runx/pull/109) | Document how scripts can read the runtime cache path as JSON | Open |
+| [Raven-Scout/Scout #1302](https://github.com/Raven-Scout/Scout/pull/1302) | Refuse an empty search pattern in `scoutctl kb search` | Open |
 
 ## What I work on
 
