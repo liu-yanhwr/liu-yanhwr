@@ -13,6 +13,7 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [decimal-labs/decimalai-python #42](https://github.com/decimal-labs/decimalai-python/pull/42) | Add a `--version` flag to `decimalai skills pull` | Open |
 | [ijaidev/gojent #182](https://github.com/ijaidev/gojent/pull/182) | Fail closed on undeclared/invalid Anthropic `ToolChoice` values | Open |
 | [study8677/PDFSpilit #16](https://github.com/study8677/PDFSpilit/pull/16) | Preview output PDF count and final-page count for interval splits | Open |
+| [auditscan-sh/mcpproof #19](https://github.com/auditscan-sh/mcpproof/pull/19) | Give fixture tests a 60s timeout instead of the 15s product default | Open |
 
 ## What I work on
 
