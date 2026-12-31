@@ -25,6 +25,7 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [wuisabel-gif/MemWhale #1040](https://github.com/wuisabel-gif/MemWhale/pull/1040) | Report the 64 KiB input limit when `mw prompt` stops mid-character | Merged |
 | [cmccomb/rust-automl #105](https://github.com/cmccomb/rust-automl/pull/105) | Preserve the last fitted preprocessor when a refit fails | Open |
 | [cmccomb/rust-automl #106](https://github.com/cmccomb/rust-automl/pull/106) | Add a classification example that reloads class probabilities | Open |
+| [seanpurvisai/demarly #95](https://github.com/seanpurvisai/demarly/pull/95) | Deliver replies to the intended open handoff in group threads | Open |
 
 ## What I work on
 
