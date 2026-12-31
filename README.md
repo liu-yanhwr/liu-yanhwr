@@ -1,0 +1,23 @@
+# Hi, I'm liu-yanhwr
+
+I audit open-source code and submit small, tested fixes for real bugs and developer-experience issues.
+
+## Open pull requests
+
+| Project | Change | Status |
+| --- | --- | --- |
+| [piyusshhjangid/CollabSpace #140](https://github.com/piyusshhjangid/CollabSpace/pull/140) | Cache the GitHub star count in the TopBar with a 15-minute TTL and 403/429 backoff | Open |
+| [study8677/amux #56](https://github.com/study8677/amux/pull/56) | Make `amux daemon start` idempotent on non-macOS platforms | Open |
+| [decimal-labs/agentversion #8](https://github.com/decimal-labs/agentversion/pull/8) | Print the real `snapshot_id` when validating `dataset_snapshot` files | Open |
+
+## What I work on
+
+- TypeScript / React / Node.js reliability and accessibility
+- Rust and Python CLI/tooling bugs
+- Small, focused patches with tests and clear reproduction notes
+
+## Audit notes
+
+I keep a public contribution log in [github-audit-log](https://github.com/liu-yanhwr/github-audit-log) with the issue, root cause, verification commands, and PR for each change.
+
+_Last updated: 2026-12-31_
