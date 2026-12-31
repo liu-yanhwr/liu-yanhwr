@@ -24,6 +24,7 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [puneet-chandna/Lattora #73](https://github.com/puneet-chandna/Lattora/pull/73) | Record `DISK_LOW` and clean up `runner.json.tmp` when final status cannot be saved | Open |
 | [wuisabel-gif/MemWhale #1040](https://github.com/wuisabel-gif/MemWhale/pull/1040) | Report the 64 KiB input limit when `mw prompt` stops mid-character | Merged |
 | [cmccomb/rust-automl #105](https://github.com/cmccomb/rust-automl/pull/105) | Preserve the last fitted preprocessor when a refit fails | Open |
+| [cmccomb/rust-automl #106](https://github.com/cmccomb/rust-automl/pull/106) | Add a classification example that reloads class probabilities | Open |
 
 ## What I work on
 
