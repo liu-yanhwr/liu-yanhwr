@@ -2,19 +2,21 @@
 
 I audit open-source code and submit small, tested fixes for real bugs and developer-experience issues.
 
-## Open pull requests
+## Pull requests
 
 | Project | Change | Status |
 | --- | --- | --- |
 | [piyusshhjangid/CollabSpace #140](https://github.com/piyusshhjangid/CollabSpace/pull/140) | Cache the GitHub star count in the TopBar with a 15-minute TTL and 403/429 backoff | Open |
 | [study8677/amux #56](https://github.com/study8677/amux/pull/56) | Make `amux daemon start` idempotent on non-macOS platforms | Open |
-| [decimal-labs/agentversion #8](https://github.com/decimal-labs/agentversion/pull/8) | Print the real `snapshot_id` when validating `dataset_snapshot` files | Open |
-| [decimal-labs/skillevaluation #8](https://github.com/decimal-labs/skillevaluation/pull/8) | Warn when `--runs` is clamped to the supported 1–10 range | Open |
+| [decimal-labs/agentversion #8](https://github.com/decimal-labs/agentversion/pull/8) | Print the real `snapshot_id` when validating `dataset_snapshot` files | Merged |
+| [decimal-labs/skillevaluation #8](https://github.com/decimal-labs/skillevaluation/pull/8) | Warn when `--runs` is clamped to the supported 1–10 range | Merged |
 | [decimal-labs/decimalai-python #42](https://github.com/decimal-labs/decimalai-python/pull/42) | Add a `--version` flag to `decimalai skills pull` | Open |
 | [ijaidev/gojent #182](https://github.com/ijaidev/gojent/pull/182) | Fail closed on undeclared/invalid Anthropic `ToolChoice` values | Open |
 | [study8677/PDFSpilit #16](https://github.com/study8677/PDFSpilit/pull/16) | Preview output PDF count and final-page count for interval splits | Open |
 | [auditscan-sh/mcpproof #19](https://github.com/auditscan-sh/mcpproof/pull/19) | Give fixture tests a 60s timeout instead of the 15s product default | Open |
 | [jordanrburger/session-bridge #94](https://github.com/jordanrburger/session-bridge/pull/94) | Reject non-positive `--limit` values in `list_antigravity_sessions` | Open |
+| [stackshy/cloudemu #2375](https://github.com/stackshy/cloudemu/pull/2375) | Allow `+` and `@` in OCI user names, matching real OCI rules | Open |
+| [jahnavi-s-it/Museum-of-Dead-Tech #6](https://github.com/jahnavi-s-it/Museum-of-Dead-Tech/pull/6) | Add ArrowLeft/ArrowRight keyboard navigation to the exhibit modal | Open |
 
 ## What I work on
 
@@ -26,4 +28,4 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 
 I keep a public contribution log in [github-audit-log](https://github.com/liu-yanhwr/github-audit-log) with the issue, root cause, verification commands, and PR for each change.
 
-_Last updated: 2026-12-31_
+_Last updated: 2027-01-01_
