@@ -20,7 +20,8 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [esploro-group/carveout #137](https://github.com/esploro-group/carveout/pull/137) | Validate `--sign-out` against `--sign` and refuse overwriting inputs | Merged |
 | [aryankahar31/runx #109](https://github.com/aryankahar31/runx/pull/109) | Document how scripts can read the runtime cache path as JSON | Open |
 | [Raven-Scout/Scout #1302](https://github.com/Raven-Scout/Scout/pull/1302) | Refuse an empty search pattern in `scoutctl kb search` | Open |
-| [Tejo0507/anyface #389](https://github.com/Tejo0507/anyface/pull/389) | Keep a leading line break in results and textareas | Open |
+| [Tejo0507/anyface #389](https://github.com/Tejo0507/anyface/pull/389) | Keep a leading line break in results and textareas | Merged |
+| [puneet-chandna/Lattora #73](https://github.com/puneet-chandna/Lattora/pull/73) | Record `DISK_LOW` and clean up `runner.json.tmp` when final status cannot be saved | Open |
 
 ## What I work on
 
