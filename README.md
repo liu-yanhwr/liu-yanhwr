@@ -12,6 +12,7 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [decimal-labs/skillevaluation #8](https://github.com/decimal-labs/skillevaluation/pull/8) | Warn when `--runs` is clamped to the supported 1–10 range | Open |
 | [decimal-labs/decimalai-python #42](https://github.com/decimal-labs/decimalai-python/pull/42) | Add a `--version` flag to `decimalai skills pull` | Open |
 | [ijaidev/gojent #182](https://github.com/ijaidev/gojent/pull/182) | Fail closed on undeclared/invalid Anthropic `ToolChoice` values | Open |
+| [study8677/PDFSpilit #16](https://github.com/study8677/PDFSpilit/pull/16) | Preview output PDF count and final-page count for interval splits | Open |
 
 ## What I work on
 
