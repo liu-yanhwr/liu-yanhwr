@@ -22,7 +22,7 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [Raven-Scout/Scout #1302](https://github.com/Raven-Scout/Scout/pull/1302) | Refuse an empty search pattern in `scoutctl kb search` | Open |
 | [Tejo0507/anyface #389](https://github.com/Tejo0507/anyface/pull/389) | Keep a leading line break in results and textareas | Merged |
 | [puneet-chandna/Lattora #73](https://github.com/puneet-chandna/Lattora/pull/73) | Record `DISK_LOW` and clean up `runner.json.tmp` when final status cannot be saved | Open |
-| [wuisabel-gif/MemWhale #1040](https://github.com/wuisabel-gif/MemWhale/pull/1040) | Report the 64 KiB input limit when `mw prompt` stops mid-character | Open |
+| [wuisabel-gif/MemWhale #1040](https://github.com/wuisabel-gif/MemWhale/pull/1040) | Report the 64 KiB input limit when `mw prompt` stops mid-character | Merged |
 | [cmccomb/rust-automl #105](https://github.com/cmccomb/rust-automl/pull/105) | Preserve the last fitted preprocessor when a refit fails | Open |
 
 ## What I work on
