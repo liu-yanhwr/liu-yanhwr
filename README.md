@@ -14,6 +14,7 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [ijaidev/gojent #182](https://github.com/ijaidev/gojent/pull/182) | Fail closed on undeclared/invalid Anthropic `ToolChoice` values | Open |
 | [study8677/PDFSpilit #16](https://github.com/study8677/PDFSpilit/pull/16) | Preview output PDF count and final-page count for interval splits | Open |
 | [auditscan-sh/mcpproof #19](https://github.com/auditscan-sh/mcpproof/pull/19) | Give fixture tests a 60s timeout instead of the 15s product default | Open |
+| [jordanrburger/session-bridge #94](https://github.com/jordanrburger/session-bridge/pull/94) | Reject non-positive `--limit` values in `list_antigravity_sessions` | Open |
 
 ## What I work on
 
