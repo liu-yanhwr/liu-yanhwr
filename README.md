@@ -40,6 +40,8 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [Tejo0507/anyface #459](https://github.com/Tejo0507/anyface/pull/459) | Exit quietly with status 130 on Ctrl+C | Merged |
 | [olo-labs/olo #898](https://github.com/olo-labs/olo/pull/898) | Explain Git-hook prerequisites before the first docs commit | Open |
 | [Tejo0507/anyface #475](https://github.com/Tejo0507/anyface/pull/475) | Give tools a `--version` option | Open |
+| [25mohit/tv-info #31](https://github.com/25mohit/tv-info/pull/31) | Tie People filter preview to the latest typed name | Open |
+| [ostrojs/http #50](https://github.com/ostrojs/http/pull/50) | Unit tests for Request input and Response helpers | Open |
 | [Ibrahem-al/loadcap #269](https://github.com/Ibrahem-al/loadcap/pull/269) | Type the Maven wrapper's build in the VS Code extension | Open |
 
 ## What I work on
