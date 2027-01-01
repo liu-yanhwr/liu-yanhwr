@@ -39,6 +39,7 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [cmccomb/mocktave #21](https://github.com/cmccomb/mocktave/pull/21) | Split dense matrix entries on any whitespace | Open |
 | [Tejo0507/anyface #459](https://github.com/Tejo0507/anyface/pull/459) | Exit quietly with status 130 on Ctrl+C | Merged |
 | [olo-labs/olo #898](https://github.com/olo-labs/olo/pull/898) | Explain Git-hook prerequisites before the first docs commit | Open |
+| [Tejo0507/anyface #475](https://github.com/Tejo0507/anyface/pull/475) | Give tools a `--version` option | Open |
 | [Ibrahem-al/loadcap #269](https://github.com/Ibrahem-al/loadcap/pull/269) | Type the Maven wrapper's build in the VS Code extension | Open |
 
 ## What I work on
