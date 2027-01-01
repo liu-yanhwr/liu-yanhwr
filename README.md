@@ -37,6 +37,7 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [Tejo0507/anyface #451](https://github.com/Tejo0507/anyface/pull/451) | Suggest the closest function name when one isn't found | Merged |
 | [olo-labs/olo #897](https://github.com/olo-labs/olo/pull/897) | Qualify premium-model troubleshooting advice | Open |
 | [cmccomb/mocktave #21](https://github.com/cmccomb/mocktave/pull/21) | Split dense matrix entries on any whitespace | Open |
+| [Tejo0507/anyface #459](https://github.com/Tejo0507/anyface/pull/459) | Exit quietly with status 130 on Ctrl+C | Open |
 
 ## What I work on
 
