@@ -26,8 +26,10 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [cmccomb/rust-automl #105](https://github.com/cmccomb/rust-automl/pull/105) | Preserve the last fitted preprocessor when a refit fails | Open |
 | [cmccomb/rust-automl #106](https://github.com/cmccomb/rust-automl/pull/106) | Add a classification example that reloads class probabilities | Open |
 | [seanpurvisai/demarly #95](https://github.com/seanpurvisai/demarly/pull/95) | Deliver replies to the intended open handoff in group threads | Open |
-| [Tejo0507/anyface #432](https://github.com/Tejo0507/anyface/pull/432) | Show the command's own usage after an unknown option | Open |
-| [Tejo0507/anyface #433](https://github.com/Tejo0507/anyface/pull/433) | Keep a list default with an empty item in the web form | Open |
+| [Tejo0507/anyface #432](https://github.com/Tejo0507/anyface/pull/432) | Show the command's own usage after an unknown option | Merged |
+| [Tejo0507/anyface #433](https://github.com/Tejo0507/anyface/pull/433) | Keep a list default with an empty item in the web form | Merged |
+| [kimgranlund/stemma #1363](https://github.com/kimgranlund/stemma/pull/1363) | Report `overlapsLeft` only for real overlaps | Open |
+| [olo-labs/olo #895](https://github.com/olo-labs/olo/pull/895) | Document Python and JSON project detection in the CLI guide | Open |
 
 ## What I work on
 
