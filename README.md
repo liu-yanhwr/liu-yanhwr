@@ -33,7 +33,7 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [cmccomb/human_regex #27](https://github.com/cmccomb/human_regex/pull/27) | Treat an empty alternatives list in `logical::or` as matching nothing | Open |
 | [magoon-labs/gamelord #673](https://github.com/magoon-labs/gamelord/pull/673) | Keep Library settings buttons visible with a long ROM path | Open |
 | [olo-labs/olo #896](https://github.com/olo-labs/olo/pull/896) | Correct starter-template license-header documentation | Open |
-| [Tejo0507/anyface #442](https://github.com/Tejo0507/anyface/pull/442) | Suggest the closest command, option or choice after a CLI typo | Open |
+| [Tejo0507/anyface #442](https://github.com/Tejo0507/anyface/pull/442) | Suggest the closest command, option or choice after a CLI typo | Merged |
 
 ## What I work on
 
