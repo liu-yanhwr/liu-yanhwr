@@ -31,6 +31,7 @@ I audit open-source code and submit small, tested fixes for real bugs and develo
 | [kimgranlund/stemma #1363](https://github.com/kimgranlund/stemma/pull/1363) | Report `overlapsLeft` only for real overlaps | Open |
 | [olo-labs/olo #895](https://github.com/olo-labs/olo/pull/895) | Document Python and JSON project detection in the CLI guide | Open |
 | [cmccomb/human_regex #27](https://github.com/cmccomb/human_regex/pull/27) | Treat an empty alternatives list in `logical::or` as matching nothing | Open |
+| [magoon-labs/gamelord #673](https://github.com/magoon-labs/gamelord/pull/673) | Keep Library settings buttons visible with a long ROM path | Open |
 
 ## What I work on
 
